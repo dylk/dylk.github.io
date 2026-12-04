@@ -2,55 +2,95 @@
 /* Typography */
 
 @font-face {
-  font-family: 'ppmori';
-  src: url('fonts/PPMori-Regular.woff2') format('woff2'),
-       url('fonts/PPMori-Regular.woff') format('woff'),
-       url('fonts/PPMori-Regular.ttf') format('truetype');
-  font-weight: 400;
-  font-style: normal;
+    font-family: 'instrument';
+    src: url('fonts/InstrumentSerif-Regular.woff2') format('woff2'),
+        url('fonts/InstrumentSerif-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
 }
 
 @font-face {
-  font-family: 'ppmori';
-  src: url('fonts/PPMori-SemiBold.woff2') format('woff2'),
-       url('fonts/PPMori-SemiBold.woff') format('woff'),
-       url('fonts/PPMori-SemiBold.ttf') format('truetype');
-  font-weight: 600;
-  font-style: normal;
+    font-family: 'ppmori';
+    src: url('fonts/PPMori-Regular.woff2') format('woff2'),
+        url('fonts/PPMori-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
 }
 
-h1, h2, h3, h4, h5, h6, p, a {
-  font-family: ppmori, Arial, sans-serif;
+@font-face {
+    font-family: 'ppmori';
+    src: url('fonts/PPMori-SemiBold.woff2') format('woff2'),
+        url('fonts/PPMori-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
 }
 
-h1, h2, h3, h4, h5, h6 {
-  letter-spacing: -3px;
-  font-weight: 600;
+body, p, a {
+    font-family: ppmori, Arial, sans-serif;
 }
 
 h1 {
-  font-size: 60px;
-  line-height: 64px;
+    font-family: instrument, Georgia, serif;
+    font-weight: 400;
+    font-size: 80px;
+    line-height: 64px;
+    letter-spacing: -2px;
+    margin-block-end: 0px;
+}
+
+h2, h3, h4, h5, h6 {
+    font-family: ppmori, Arial, sans-serif;
 }
 
 a {
-  color: #000;
+    color: #000;
 }
 
 a:hover {
-  color: #ce4c03;
+    color: #ce4c03;
 }
 
 .button {
-  padding: 12px 20px;
-  border: 1px solid #000;
-  border-radius: 4px;
+    padding: 12px 20px;
+    border: 1px solid #000;
+    border-radius: 4px;
 }
+
+/* Decoration */
+
+body {
+  background-color: #ffffff;
+  background-image: linear-gradient(
+    -60.3deg,
+    rgb(214, 98, 40) 0.62%,
+    rgb(255, 176, 177) 53.57%,
+    rgb(255, 241, 226) 94.1%
+  );
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* keeps the gradient fixed while the page scrolls */
+  min-height: 100vh;
+}
+
 
 /* Layout */
 
 .container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 16px;
+    max-width: 600px;
+    padding: 80px 20px;
+}
+
+.header {
+    margin-bottom: 40px;
+}
+
+.contact {
+    margin-bottom: 80px;
+}
+
+.content {
+    margin-bottom: 40px;
+}
+
+.experience {
+    margin-bottom: 80px;
 }
