@@ -127,7 +127,7 @@ body {
 /* media */
 
 .hero-gif {
-    mix-blend-mode: darken;
+    mix-blend-mode: multiply;
     max-width: 250px;
     margin: -15px -15px -40px -15px;
 }
