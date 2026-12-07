@@ -59,16 +59,15 @@ a:hover {
 /* Decoration */
 
 body {
-  background-color: #ffffff;
-  background-image: linear-gradient(
-    -60.3deg,
-    rgb(214, 98, 40) 0.62%,
-    rgb(255, 176, 177) 53.57%,
-    rgb(255, 241, 226) 94.1%
-  );
-  background-repeat: no-repeat;
-  background-attachment: fixed; /* keeps the gradient fixed while the page scrolls */
-  min-height: 100vh;
+    background: #fff1e2; /* fallback */
+    background-image: linear-gradient(
+        163.24deg,
+        #fff1e2 36%,
+        #fb992f 150%
+    );
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* keeps the gradient fixed while the page scrolls */
+    min-height: 100vh;
 }
 
 

@@ -1,2 +1,3 @@
 # dylk.github.io
-Personal site
+Portfolio site for Dylan Kelson. 
+2026
