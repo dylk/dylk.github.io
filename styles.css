@@ -71,6 +71,11 @@ a:hover {
     background: #ff8f50;
 }
 
+::selection {
+  background-color: #ff8f50; /* Highlight background */
+  color: #000000;            /* Highlighted text color */
+}
+
 /* Decoration */
 
 body {
