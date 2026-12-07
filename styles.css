@@ -1,3 +1,12 @@
+/* reset */
+*, *::before, *::after { box-sizing: border-box; }
+/** { margin: 0; }*/
+body { line-height: 1.5; -webkit-font-smoothing: antialiased; }
+img, picture, video, canvas, svg { display: block; max-width: 100%; }
+input, button, textarea, select { font: inherit; }
+p, h1, h2, h3, h4, h5, h6 { overflow-wrap: break-word; }
+
+
 
 /* Typography */
 
@@ -35,11 +44,12 @@ h1 {
     font-size: 80px;
     line-height: 64px;
     letter-spacing: -2px;
-    margin-block-end: 0px;
+    margin: 0;
 }
 
 h2, h3, h4, h5, h6 {
     font-family: ppmori, Arial, sans-serif;
+    line-height: 1.25;
 }
 
 a {
@@ -54,6 +64,11 @@ a:hover {
     padding: 12px 20px;
     border: 1px solid #000;
     border-radius: 4px;
+}
+
+.button:hover {
+    color: #000;
+    background: #ff8f50;
 }
 
 /* Decoration */
@@ -73,13 +88,27 @@ body {
 
 /* Layout */
 
+.layout {
+    padding: 20px;
+    display: flex;
+    gap: 0;
+    flex-direction: column-reverse;
+}
+
+@media (min-width: 768px) {
+    .layout {
+        padding: 40px;
+        gap: 16px;
+        flex-direction: row;
+    }
+}
+
 .container {
     max-width: 600px;
-    padding: 80px 20px;
 }
 
 .header {
-    margin-bottom: 40px;
+    margin: 50px 0;
 }
 
 .contact {
@@ -87,9 +116,24 @@ body {
 }
 
 .content {
-    margin-bottom: 40px;
+    margin-bottom: 80px;
 }
 
 .experience {
     margin-bottom: 80px;
+}
+
+
+/* media */
+
+.hero-gif {
+    mix-blend-mode: darken;
+    max-width: 250px;
+    margin: -15px -15px -40px -15px;
+}
+
+@media (min-width: 768px) {
+    .hero-gif {
+        margin: 0;
+    }
 }
